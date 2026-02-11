@@ -1,0 +1,168 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+/* Basic Navigation Styles */
+.main-nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 70px;
+  background-color: #404e67; /* Match sidebar color for consistency */
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 32px;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+.brand-toggle-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.nav-logo-container {
+  display: flex;
+  align-items: center;
+  background-color: #ffffff;
+  padding: 6px 16px;
+  border-radius: 24px; /* Pill shape */
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  margin-right: 8px;
+}
+
+.nav-logo {
+  height: 38px; /* Slightly larger for visibility */
+  width: auto;
+  image-rendering: -webkit-optimize-contrast;
+  image-rendering: crisp-edges;
+  object-fit: contain;
+}
+
+.sidebar-toggle-btn {
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: #fff;
+  font-size: 18px;
+  cursor: pointer;
+  padding: 8px 12px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+}
+
+.sidebar-toggle-btn:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  border-color: rgba(255, 255, 255, 0.4);
+}
+
+.nav-toggle-container {
+  display: flex;
+  align-items: center;
+}
+
+/* Right Section */
+.nav-menu {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.nav-user-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 6px 16px;
+  background-color: rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  transition: all 0.2s ease;
+}
+
+.nav-user-info:hover {
+  background-color: rgba(255, 255, 255, 0.15);
+}
+
+.nav-username {
+  font-size: 14px;
+  font-weight: 600;
+  color: #f9fafb; /* Light text */
+  margin: 0;
+}
+
+.nav-link {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  color: #d1d5db; /* Light gray text */
+  text-decoration: none;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.2s ease;
+  border-radius: 6px;
+}
+
+.nav-link:hover {
+  color: #ffffff;
+  background-color: rgba(255, 255, 255, 0.1);
+  text-decoration: none;
+}
+
+.nav-link.logout {
+  color: #fca5a5; /* Light red */
+  font-weight: 600;
+}
+
+.nav-link.logout:hover {
+  color: #f87171;
+  background-color: rgba(239, 68, 68, 0.1);
+}
+
+.navbar-toggle {
+  border: none;
+  padding: 8px;
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.navbar-toggle .navbar-toggle-icon {
+  background-image: url("data:image/svg+xml,%3csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3e%3cpath stroke='rgba(255, 255, 255, 0.7)' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+
+/* Override React Bootstrap Navbar styles */
+.navbar-light .navbar-nav .nav-link {
+  color: #d1d5db;
+}
+
+.navbar-light .navbar-nav .nav-link:hover {
+  color: #ffffff;
+}
+
+/* Ensure Logo area has enough width to look balanced */
+.nav-logo-anchor {
+  padding: 0;
+  margin-right: 16px;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .nav-menu {
+    margin-top: 16px;
+    background-color: #1f2937;
+    padding: 16px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  }
+  
+  .nav-user-info {
+    width: 100%;
+    justify-content: center;
+    margin-bottom: 12px;
+  }
+}

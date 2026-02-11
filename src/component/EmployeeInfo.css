@@ -1,0 +1,112 @@
+/* Basic Employee Info Styles */
+.emp-info-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.profile-card {
+  background-color: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  overflow: hidden;
+  margin-bottom: 20px;
+}
+
+.profile-header {
+  background-color: #395faf;
+  padding: 24px;
+  text-align: center;
+  color: #fff;
+}
+
+.profile-avatar {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background-color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 12px;
+  font-size: 32px;
+  color: #395faf;
+}
+
+.profile-name {
+  font-size: 24px;
+  font-weight: 600;
+  margin: 0 0 4px;
+}
+
+.profile-role {
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+.profile-body {
+  padding: 20px;
+}
+
+.info-section {
+  margin-bottom: 20px;
+}
+
+.info-section-title {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 0 0 16px;
+  border-bottom: 2px solid #395faf;
+  display: inline-block;
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 16px;
+}
+
+.info-item {
+  padding: 12px;
+  background-color: #f7fafc;
+  border-radius: 4px;
+}
+
+.info-label {
+  font-size: 12px;
+  font-weight: 600;
+  color: #666;
+  margin-bottom: 4px;
+}
+
+.info-value {
+  font-size: 15px;
+  color: #333;
+}
+
+.empinfo-button {
+  display: inline-block;
+  padding: 8px 16px;
+  margin: 8px;
+  border: 1px solid #395faf;
+  border-radius: 4px;
+  color: #395faf;
+  text-decoration: none;
+  cursor: pointer;
+  background-color: #fff;
+}
+
+.empinfo-button:hover {
+  background-color: #395faf;
+  color: #fff;
+}
+
+.action-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 1px solid #ddd;
+}
+

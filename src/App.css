@@ -1,0 +1,43 @@
+body {
+  margin: 0;
+  font-family: 'Roboto', sans-serif;
+}
+
+.task-alert-toast {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 1000;
+  background: #ffffff;
+  border-left: 4px solid #c62828;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+  padding: 10px 12px 10px 14px;
+  max-width: 320px;
+  font-size: 13px;
+}
+
+.task-alert-title {
+  font-weight: 600;
+  margin-bottom: 4px;
+  color: #c62828;
+}
+
+.task-alert-body {
+  color: #333;
+  margin-bottom: 6px;
+}
+
+.task-alert-close-btn {
+  border: none;
+  background: #c62828;
+  color: #fff;
+  padding: 4px 10px;
+  font-size: 12px;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+.task-alert-close-btn:hover {
+  background: #b71c1c;
+}
+

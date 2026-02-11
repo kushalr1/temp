@@ -1,0 +1,76 @@
+/* Basic Employee Styles */
+.outer-empingo-div {
+  width: 80%;
+  margin: 70px auto 20px;
+  padding: 0 16px;
+}
+
+.outer-empingo-div a:hover {
+  text-decoration: none;
+}
+
+.emp-card {
+  background-color: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.emp-button {
+  display: inline-block;
+  padding: 8px 16px;
+  margin: 4px;
+  border-radius: 4px;
+  text-decoration: none;
+  cursor: pointer;
+  border: 1px solid #ddd;
+  background-color: #fff;
+}
+
+.emp-button-primary {
+  background-color: #395faf;
+  color: white;
+  border: none;
+}
+
+.emp-table-container {
+  overflow-x: auto;
+}
+
+.emp-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.emp-table th,
+.emp-table td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+.emp-table th {
+  background-color: #f7fafc;
+  font-weight: 600;
+}
+
+.emp-form-group {
+  margin-bottom: 16px;
+}
+
+.emp-form-label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 500;
+}
+
+.emp-form-input {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  box-sizing: border-box;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+

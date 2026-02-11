@@ -1,0 +1,72 @@
+/* Basic Role Table Styles */
+#table-div {
+  width: 98%;
+  height: auto;
+  min-height: 400px;
+  margin: auto;
+  font-size: 14px;
+}
+
+#inner-table-div {
+  overflow-x: auto;
+}
+
+#role-table {
+  font-size: 14px;
+  width: 100%;
+  margin: 0;
+  text-align: left;
+  border-collapse: collapse;
+}
+
+#role-table thead {
+  border-bottom: 2px solid #e2e8f0;
+  background-color: #f7fafc;
+}
+
+#role-table th {
+  padding: 14px 16px;
+  font-weight: 600;
+}
+
+#role-table tbody tr {
+  border-bottom: 1px solid #e2e8f0;
+  height: 48px;
+}
+
+#role-table td {
+  padding: 14px 16px;
+}
+
+#role-title {
+  display: inline-block;
+  margin: 10px;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.action-icon {
+  cursor: pointer;
+  margin-right: 8px;
+}
+
+#table-div svg {
+  cursor: pointer;
+}
+
+.table-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 10px auto;
+  padding: 0 1%;
+}
+
+#loading-bar {
+  width: 100%;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
